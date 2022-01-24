@@ -21,6 +21,6 @@ end
 return App
 ```
 
-#Beastcraft Libraries
+# Beastcraft Libraries
 Beastcraft has a handful of basic essential libraries for creating elements and helpful tools 
 A list of attributes and methods exposed by the beastcraft require can be found <HERE(link to Beastcraft returns)> 
